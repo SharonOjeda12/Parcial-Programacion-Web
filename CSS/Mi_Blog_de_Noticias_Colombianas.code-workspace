@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"path": "../../Sitio Web"
+		},
+		{
+			"path": "../../Sitio_Web_ingindustrual"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "Mi_Blog_de_Noticias_Colombianas"
+	}
+}
